@@ -1,6 +1,6 @@
 Welcome to the fut22-web-app wiki!
 
-1. [[Setup instructions|setup-instructions]]
+1. [[Setup instructions]]
 
 2. [[Default mode trading|default-mode-trading]]
 
